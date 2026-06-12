@@ -11,14 +11,14 @@ Reusable skills for Java/Quarkus development with hexagonal architecture, Postgr
 | 3 | **QuarkusTest + JUnit 5** | `quarkus-test-junit/SKILL.md` | @QuarkusTest, REST-assured, Testcontainers, Mockito |
 | 4 | **Redis Integration** | `redis-integration/SKILL.md` | Caching, distributed locks, pub/sub, rate limiting, Redisson |
 | 5 | **Quarkus Best Practices** | `quarkus-best-practices/SKILL.md` | 25 rules: conventions, security, config, health, OpenAPI |
+| 6 | **MyBatis + Quarkus** | `mybatis-quarkus/SKILL.md` | Annotation/XML mappers, @Param, SqlSessionFactory, multi-datasource |
 
 ## Usage
 
 These skills are designed as portable Markdown documents that can be:
 
-1. **Used by Hermes Agent** — install via `hermes skills install <path-to-SKILL.md>`
-2. **Used by other coding agents** — load the SKILL.md into the agent's context
-3. **Read by humans** — reference during code review or onboarding
+1. **Used by other coding agents** — load the SKILL.md into the agent's context
+2. **Read by humans** — reference during code review or onboarding
 
 Each skill follows a consistent format:
 - **YAML frontmatter** with name, description, tags, and related skills
@@ -35,3 +35,5 @@ Each skill follows a consistent format:
 - [quarkus-hexagonal (GitHub)](https://github.com/fredofm/quarkus-hexagonal)
 - [quarkus-best-practices (GitHub)](https://github.com/andredesousa/quarkus-best-practices)
 - [Redisson Quarkus Integration](https://redisson.pro/blog/advanced-redis-integration-with-quarkus.html)
+- [Quarkiverse MyBatis](https://docs.quarkiverse.io/quarkus-mybatis/dev/index.html)
+- [quarkus-mybatis (GitHub)](https://github.com/quarkiverse/quarkus-mybatis)
